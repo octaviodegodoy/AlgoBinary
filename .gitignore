@@ -128,3 +128,6 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Local credentials (copy config.example.txt to config.txt)
+config.txt
